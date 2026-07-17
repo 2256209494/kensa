@@ -18,3 +18,4 @@
 
 - [项目简报](docs/PROJECT_BRIEF.md)
 - [路线图](docs/ROADMAP.md)
+- [开发说明](docs/DEVELOPMENT.md)

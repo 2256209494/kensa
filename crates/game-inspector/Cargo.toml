@@ -1,0 +1,7 @@
+[package]
+name = "game-localizer-inspector"
+version = "0.1.0"
+edition = "2021"
+description = "Read-only Unity IL2CPP game directory inspector"
+
+[dependencies]
