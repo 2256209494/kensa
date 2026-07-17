@@ -52,8 +52,8 @@ credentials.json
 credentials.local.*
 secrets.local.*
 
-# Kensa local runtime data
-/.kensa/
+# Project local runtime data
+/.game-localizer/
 /local-cache/
 /test-downloads/
 /user-config/
