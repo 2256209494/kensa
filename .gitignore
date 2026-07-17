@@ -1,0 +1,59 @@
+# Operating system files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors and IDEs
+.vs/
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.swp
+*.swo
+*~
+
+# Rust
+target/
+
+# Node.js
+node_modules/
+dist/
+.npm/
+.pnpm-store/
+
+# .NET
+bin/
+obj/
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+
+# Environment files and local credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+credentials.json
+credentials.local.*
+secrets.local.*
+
+# Project local runtime data
+/.game-localizer/
+/local-cache/
+/test-downloads/
+/user-config/
